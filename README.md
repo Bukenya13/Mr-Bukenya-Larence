@@ -8,8 +8,8 @@
 
 📍 **Kampala, Uganda** | 📧 **phem.hancho@gmail.com** | ☎️ **+256 750 289 658 | +256 780 557 561**
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-[![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/yourusername)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bukenya-lawrence-244b23355/)
+[![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/Bukenya13/Mr-Bukenya-Larence)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:phem.hancho@gmail.com)
 
 ---
@@ -150,8 +150,8 @@ I'm always open to discussing **software development opportunities**, **technica
 
 - 📧 **Email:** phem.hancho@gmail.com
 - ☎️ **Phone:** +256 750 289 658 | +256 780 557 561
-- 💼 **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 **GitHub:** [github.com/yourusername](https://github.com/yourusername)
+- 💼 **LinkedIn:** [linkedin.com/in/bukenya-lawrence-244b23355](https://www.linkedin.com/in/bukenya-lawrence-244b23355/)
+- 🐙 **GitHub:** [github.com/Bukenya13/Mr-Bukenya-Larence](https://github.com/Bukenya13/Mr-Bukenya-Larence)
 
 ---
 
